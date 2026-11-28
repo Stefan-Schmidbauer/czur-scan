@@ -1,0 +1,5 @@
+# System packages (apt)
+python3-tk
+python3-venv
+ffmpeg
+xdg-utils

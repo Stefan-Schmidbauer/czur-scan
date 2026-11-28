@@ -1,0 +1,20 @@
+<svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <!-- Document camera: stand -->
+  <rect x="10" y="58" width="22" height="6" rx="2" fill="#34495e" stroke="#ecf0f1" stroke-width="2"/>
+  <path d="M18 58 V14 H44" fill="none" stroke="#ecf0f1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Camera head with lens -->
+  <rect x="38" y="9" width="22" height="10" rx="3" fill="#2c3e50" stroke="#ecf0f1" stroke-width="2"/>
+  <rect x="45" y="18" width="8" height="4" rx="1" fill="#3498db"/>
+
+  <!-- Light cone -->
+  <path d="M46 23 L36 50 M52 23 L62 50" stroke="#3498db" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+
+  <!-- Capture beam: green triangle widening towards the document -->
+  <path d="M48.25 24 H49.75 L59 49 H39 Z" fill="#2ecc71" opacity="0.85" stroke-linejoin="round"/>
+
+  <!-- Document under the camera -->
+  <rect x="34" y="50" width="30" height="14" rx="2" fill="#ecf0f1"/>
+  <rect x="38" y="54" width="16" height="2" rx="1" fill="#2c3e50"/>
+  <rect x="38" y="58" width="22" height="2" rx="1" fill="#2c3e50"/>
+</svg>

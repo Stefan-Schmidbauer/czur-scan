@@ -1,0 +1,5 @@
+# Python packages for the "standard" profile
+pillow>=10.0
+# page detection/straightening and adaptive black & white (optional in the app)
+opencv-python-headless>=4.8
+numpy>=1.24
