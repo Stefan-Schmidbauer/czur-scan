@@ -129,5 +129,7 @@ Removes the virtual environment and the menu entry. Your settings in
 
 [MIT](LICENSE) © 2026 Stefan Schmidbauer
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 CZUR is a trademark of its owner. This project is not affiliated with or
 endorsed by CZUR.
